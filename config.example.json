@@ -1,0 +1,14 @@
+{
+  "conversation_dir": "%USERPROFILE%\\.lmstudio\\conversations",
+  "db_path": "data\\memory.db",
+  "faiss_index_path": "index\\memory.faiss",
+  "faiss_ids_path": "index\\chunk_ids.json",
+  "lmstudio_embeddings_url": "http://127.0.0.1:1234/v1/embeddings",
+  "embedding_model": "text-embedding-nomic-embed-text-v1.5",
+  "poll_seconds": 5,
+  "chunk_chars": 1800,
+  "chunk_overlap": 200,
+  "hybrid_semantic_weight": 0.7,
+  "hybrid_keyword_weight": 0.3,
+  "default_top_k": 8
+}
